@@ -1,0 +1,29 @@
+.all{
+    width: 100%;
+    height: 700px;
+}
+.all1{
+    width: 70%;
+    height: 700px;
+    float: left;
+}
+.your{
+    width: 70%;
+    height: 50px;
+    padding: 20px;
+    background-color: blue;
+}
+.product1{
+ text-align: center;
+ float: left;
+background-color: beige;
+ width: 16.75%;
+ margin-bottom: 1%;
+ height: 300px;
+ margin-right: 1%;
+}
+.all2{
+    width: 30%;
+    height: 700px;
+    float: left;
+}
